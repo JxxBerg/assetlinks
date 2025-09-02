@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.example.forgot_password2",
+      "sha256_cert_fingerprints": [
+        "3D:C5:C4:88:2E:33:D0:8C:E8:E1:7C:EE:8B:72:21:C6:21:3A:F1:49:00:60:12:CD:81:F5:4E:7A:C6:EA:80:76"
+      ]
+    }
+  }
+]
